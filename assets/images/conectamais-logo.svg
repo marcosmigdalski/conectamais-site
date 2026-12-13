@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 145" role="img" aria-labelledby="title desc">
+  <title id="title">Conecta Mais</title>
+  <desc id="desc">Curso de IA para maturidade</desc>
+  <defs>
+    <linearGradient id="cm-symbol" x1="14" y1="118" x2="126" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#17b8c8"/>
+      <stop offset=".48" stop-color="#1386bd"/>
+      <stop offset="1" stop-color="#7b35d5"/>
+    </linearGradient>
+    <linearGradient id="cm-word" x1="388" y1="38" x2="548" y2="91" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#155eaa"/>
+      <stop offset="1" stop-color="#7b35d5"/>
+    </linearGradient>
+  </defs>
+
+  <g fill="none" stroke="url(#cm-symbol)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M41 35C23 45 13 63 13 84" stroke-width="8"/>
+    <path d="M99 35c18 10 28 28 28 49" stroke-width="8"/>
+    <path d="M26 108c9 14 23 23 39 27" stroke-width="8"/>
+    <path d="M114 108c-9 14-23 23-39 27" stroke-width="8"/>
+    <circle cx="70" cy="18" r="11" fill="#073d73" stroke="none"/>
+    <circle cx="16" cy="101" r="10" fill="#17b8c8" stroke="none"/>
+    <circle cx="124" cy="101" r="10" fill="#7b35d5" stroke="none"/>
+
+    <path d="M70 48c-7-9-22-9-29 0-9 0-16 7-16 16 0 5 2 9 5 12-3 4-4 8-4 13 0 9 7 16 16 16 4 9 16 13 28 7V48Z" stroke-width="7"/>
+    <path d="M70 48c7-9 22-9 29 0 9 0 16 7 16 16 0 5-2 9-5 12 3 4 4 8 4 13 0 9-7 16-16 16-4 9-16 13-28 7V48Z" stroke-width="7"/>
+
+    <path d="M52 62v13l12 12v20M88 62v13L76 87v20M43 83h11l9 9M97 83H86l-9 9" stroke-width="5"/>
+    <circle cx="52" cy="60" r="5" fill="#17b8c8" stroke="none"/>
+    <circle cx="43" cy="83" r="5" fill="#17b8c8" stroke="none"/>
+    <circle cx="63" cy="108" r="5" fill="#178fbe" stroke="none"/>
+    <circle cx="88" cy="60" r="5" fill="#6e43d3" stroke="none"/>
+    <circle cx="97" cy="83" r="5" fill="#7b35d5" stroke="none"/>
+    <circle cx="77" cy="108" r="5" fill="#7040d4" stroke="none"/>
+  </g>
+
+  <text x="148" y="82" fill="#073d73" font-family="Inter, Aptos, Segoe UI, Arial, sans-serif" font-size="57" font-weight="800" letter-spacing="-3">Conecta<tspan fill="url(#cm-word)">mais</tspan></text>
+  <text x="151" y="116" fill="#164873" font-family="Inter, Aptos, Segoe UI, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing=".4">Curso de IA para maturidade</text>
+</svg>

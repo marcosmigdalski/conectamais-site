@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Símbolo Rede de Mentores Masters</title>
+  <desc id="desc">Um balão de conversa com um ponto de interrogação conectado e uma centelha.</desc>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="#0c2531"/>
+  <path d="M24 28h57c11.6 0 21 9.4 21 21v12c0 11.6-9.4 21-21 21H53L32 99V82h-8c-6.6 0-12-5.4-12-12V40c0-6.6 5.4-12 12-12Z" fill="#2f9e92"/>
+  <path d="M43 49.5c1.8-10 10.4-15.7 21.8-15.7 12.1 0 21.2 6.7 21.2 17 0 8.3-4.6 12.5-11.3 16.4-5.5 3.2-7.7 5.8-7.7 11.2" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="67" cy="91" r="5.8" fill="#e76f3c"/>
+  <path d="m96 12 2.8 7.2 7.2 2.8-7.2 2.8L96 32l-2.8-7.2L86 22l7.2-2.8L96 12Z" fill="#e76f3c"/>
+</svg>

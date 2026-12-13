@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soluções &amp; Áreas de Atuação | ConectaMais — Inteligência Aplicada</title>
+  <meta name="description" content="Conheça em detalhes as 5 áreas de atuação da ConectaMais: Desenvolvimento e Agentes Autônomos, Consultoria e Governança de Dados, Capacitação Corporativa, Pesquisa e Relações Humanas, e Eventos Técnicos.">
+  <meta name="theme-color" content="#082a52">
+  <link rel="icon" type="image/svg+xml" href="assets/images/conectamais-favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       HEADER UNIFICADO COM SUBMENUS (SOLUÇÕES ATIVO)
+       ====================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="ConectaMais — Início">
+        <img src="assets/images/logo-oficial-conectamais.png" alt="ConectaMais — Inteligência Aplicada" width="240" height="54">
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <div class="nav-item">
+          <a href="index.html" class="nav-link">Início</a>
+        </div>
+
+        <div class="nav-item has-dropdown">
+          <button type="button" class="nav-link active" aria-expanded="false" aria-haspopup="true">
+            <span>Soluções</span>
+            <svg class="nav-caret" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <a href="#desenvolvimento" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Desenvolvimento &amp; IA <span class="dropdown-badge teal">Área 01</span></span>
+              <span class="dropdown-desc">Sistemas inteligentes, customizáveis e agentes autônomos.</span>
+            </a>
+            <a href="#consultoria" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Consultoria &amp; Governança <span class="dropdown-badge teal">Área 02</span></span>
+              <span class="dropdown-desc">Gestão da inovação, governança de dados e inteligência social.</span>
+            </a>
+            <a href="#capacitacao" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Capacitação Corporativa <span class="dropdown-badge teal">Área 03</span></span>
+              <span class="dropdown-desc">Cursos híbridos, formação gerencial e treinamentos práticos.</span>
+            </a>
+            <a href="#pesquisa" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Pesquisa &amp; Relações Humanas <span class="dropdown-badge teal">Área 04</span></span>
+              <span class="dropdown-desc">P&amp;D experimental e IA humanizada para dinâmicas organizacionais.</span>
+            </a>
+            <a href="#eventos" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Eventos &amp; Workshops <span class="dropdown-badge teal">Área 05</span></span>
+              <span class="dropdown-desc">Workshops especializados, seminários corporativos e palestras.</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="index.html#ecossistema" class="nav-link">Ecossistema</a>
+        </div>
+
+        <div class="nav-item has-dropdown">
+          <button type="button" class="nav-link" aria-expanded="false" aria-haspopup="true">
+            <span>Cursos</span>
+            <svg class="nav-caret" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+          </button>
+          <div class="dropdown-menu" role="menu">
+            <a href="cursos/ia-maturidade.html" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Curso de IA para Maturidade (50+ / 60+) <span class="dropdown-badge">ConectaMais IA 50+</span></span>
+              <span class="dropdown-desc">Sprint presencial em Curitiba, prática guiada no celular e turma VIP.</span>
+            </a>
+            <a href="#capacitacao" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Educação &amp; Capacitação Corporativa <span class="dropdown-badge teal">In-Company</span></span>
+              <span class="dropdown-desc">Qualificação profissional de equipes e formação gerencial em IA.</span>
+            </a>
+            <a href="cursos/rede-de-mentores.html" class="dropdown-link" role="menuitem">
+              <span class="dropdown-title">Rede de Mentores Masters <span class="dropdown-badge">Iniciativa</span></span>
+              <span class="dropdown-desc">Capacitação de profissionais 50+ para ensinar Inteligência Artificial.</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="index.html#contato" class="nav-link">Contato</a>
+        </div>
+      </nav>
+
+      <div class="header-cta">
+        <a href="index.html#contato" class="btn btn-primary btn-sm">Falar com Especialista</a>
+      </div>
+
+      <button id="mobile-toggle" class="mobile-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-nav-list">
+        <a href="index.html" class="mobile-nav-link">Início</a>
+
+        <button type="button" class="mobile-sub-trigger" aria-expanded="true">
+          <span>Soluções Corporativas</span>
+          <span>▾</span>
+        </button>
+        <div class="mobile-sub-panel open">
+          <a href="#desenvolvimento" class="mobile-sub-link">01. Desenvolvimento &amp; Agentes Autônomos</a>
+          <a href="#consultoria" class="mobile-sub-link">02. Consultoria &amp; Governança de Dados</a>
+          <a href="#capacitacao" class="mobile-sub-link">03. Capacitação e Educação Corporativa</a>
+          <a href="#pesquisa" class="mobile-sub-link">04. Pesquisa e Relações Humanas</a>
+          <a href="#eventos" class="mobile-sub-link">05. Eventos e Disseminação Técnica</a>
+        </div>
+
+        <a href="index.html#ecossistema" class="mobile-nav-link">Ecossistema de IA</a>
+
+        <button type="button" class="mobile-sub-trigger" aria-expanded="false">
+          <span>Cursos &amp; Educação</span>
+          <span>▾</span>
+        </button>
+        <div class="mobile-sub-panel">
+          <a href="cursos/ia-maturidade.html" class="mobile-sub-link">Curso de IA para Maturidade (50+ / 60+)</a>
+          <a href="#capacitacao" class="mobile-sub-link">Capacitação Corporativa In-Company</a>
+          <a href="cursos/rede-de-mentores.html" class="mobile-sub-link">Rede de Mentores Masters</a>
+        </div>
+
+        <a href="index.html#contato" class="mobile-nav-link">Contato</a>
+      </div>
+
+      <div class="mobile-drawer-cta">
+        <a href="index.html#contato" class="btn btn-primary">Falar com Especialista</a>
+        <a href="https://wa.me/5541988764721?text=Ol%C3%A1%21%20Gostaria%20de%20conhecer%20as%20solu%C3%A7%C3%B5es%20de%20IA%20da%20Conectamais." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp (41) 98876-4721</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Trilha de navegação + atalhos para as 5 áreas -->
+  <nav class="breadcrumb-bar" aria-label="Trilha de navegação">
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem;">
+      <ol class="breadcrumb-list">
+        <li><a href="index.html">Início</a></li>
+        <li aria-hidden="true">/</li>
+        <li>Soluções &amp; Áreas de Atuação</li>
+      </ol>
+      <div style="display:flex; gap:1rem; flex-wrap:wrap; font-weight:600;">
+        <a href="#desenvolvimento">Desenvolvimento</a>
+        <a href="#consultoria">Consultoria</a>
+        <a href="#capacitacao">Capacitação</a>
+        <a href="#pesquisa">Pesquisa</a>
+        <a href="#eventos">Eventos</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero compacto de Soluções -->
+    <section class="hero" style="padding: clamp(2.8rem, 4.5vw, 4.2rem) 0;">
+      <div class="container" style="max-width:860px; text-align:center;">
+        <span class="eyebrow" style="justify-content:center;">Áreas de Atuação</span>
+        <h1 style="font-size: clamp(2rem, 3.8vw, 3.1rem); margin-bottom:1rem;">O que <em>fazemos</em> na ConectaMais</h1>
+        <p class="hero-lead" style="margin:0 auto;">
+          Nossa atuação abrange todo o ciclo de maturidade em Inteligência Artificial — do desenvolvimento de software e governança de dados à formação executiva, pesquisa experimental e disseminação técnica.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ÁREA 01 — DESENVOLVIMENTO E AGENTES AUTÔNOMOS
+         ==================================================================== -->
+    <section id="desenvolvimento" class="pillar-detail-section section-white">
+      <div class="container pillar-split">
+        <div class="pillar-content">
+          <span class="pillar-badge teal">Área de Atuação 01 • Engenharia de Software &amp; IA</span>
+          <h2>Desenvolvimento e Agentes Autônomos</h2>
+          <p class="pillar-subtitle">
+            Criação, licenciamento e suporte de programas inteligentes de computador.
+          </p>
+
+          <ul class="pillar-features">
+            <li>
+              <span class="feature-bullet-icon">01</span>
+              <div>
+                <strong>Sistemas Customizáveis</strong>
+                <span>Arquiteturas adaptadas à necessidade de cada cliente.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">02</span>
+              <div>
+                <strong>Agentes Autônomos</strong>
+                <span>Fluxos operacionais orientados por inteligência artificial.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">03</span>
+              <div>
+                <strong>Suporte Continuado</strong>
+                <span>Manutenção técnica e evolução dos modelos.</span>
+              </div>
+            </li>
+          </ul>
+
+          <a href="index.html#contato" class="btn btn-primary">Solicitar Projeto de Desenvolvimento</a>
+        </div>
+
+        <div class="pillar-media">
+          <div class="pillar-media-frame">
+            <img src="assets/images/pilar-desenvolvimento.jpg" alt="Engenharia de sistemas inteligentes e agentes autônomos da ConectaMais">
+            <span class="pillar-media-tag">Arquitetura &amp; Agentes Autônomos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ÁREA 02 — CONSULTORIA E GOVERNANÇA DE DADOS
+         ==================================================================== -->
+    <section id="consultoria" class="pillar-detail-section section-cream">
+      <div class="container pillar-split reverse">
+        <div class="pillar-content">
+          <span class="pillar-badge">Área de Atuação 02 • Estratégia &amp; Conformidade</span>
+          <h2>Consultoria e Governança de Dados</h2>
+          <p class="pillar-subtitle">
+            Orientação executiva para maturidade digital e conformidade ética.
+          </p>
+
+          <ul class="pillar-features">
+            <li>
+              <span class="feature-bullet-icon">01</span>
+              <div>
+                <strong>Gestão de Inovação</strong>
+                <span>Roteiros claros para adoção de inteligência artificial.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">02</span>
+              <div>
+                <strong>Governança de Dados</strong>
+                <span>Privacidade, conformidade regulatória e segurança corporativa.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">03</span>
+              <div>
+                <strong>Inteligência Social</strong>
+                <span>Análise preditiva de dinâmicas e impactos organizacionais.</span>
+              </div>
+            </li>
+          </ul>
+
+          <a href="index.html#contato" class="btn btn-teal">Agendar Diagnóstico de Governança</a>
+        </div>
+
+        <div class="pillar-media">
+          <div class="pillar-media-frame">
+            <img src="assets/images/pilar-consultoria.jpg" alt="Consultoria executiva em governança de dados e adoção ética de Inteligência Artificial">
+            <span class="pillar-media-tag">Maturidade Digital &amp; LGPD</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ÁREA 03 — CAPACITAÇÃO E EDUCAÇÃO CORPORATIVA
+         ==================================================================== -->
+    <section id="capacitacao" class="pillar-detail-section section-white">
+      <div class="container pillar-split">
+        <div class="pillar-content">
+          <span class="pillar-badge teal">Área de Atuação 03 • Educação Corporativa</span>
+          <h2>Capacitação e Educação Corporativa</h2>
+          <p class="pillar-subtitle">
+            Qualificação profissional de equipes para a era da inteligência artificial.
+          </p>
+
+          <ul class="pillar-features">
+            <li>
+              <span class="feature-bullet-icon">01</span>
+              <div>
+                <strong>Cursos Híbridos</strong>
+                <span>Modalidades presenciais e à distância estruturadas.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">02</span>
+              <div>
+                <strong>Formação Gerencial</strong>
+                <span>Tomada de decisão amparada por tecnologias emergentes.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">03</span>
+              <div>
+                <strong>Treinamentos Práticos</strong>
+                <span>Aplicação direta nos fluxos internos das empresas.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="subpage-callout">
+            <p>
+              <strong>Procurando nossos cursos presenciais abertos?</strong> Conheça a página dedicada ao <em>Curso de IA para 30+, 40+, 50+ e 60+</em>.
+            </p>
+            <a href="cursos/ia-maturidade.html" class="btn btn-primary btn-sm">Ir para Cursos de IA →</a>
+          </div>
+        </div>
+
+        <div class="pillar-media">
+          <div class="pillar-media-frame">
+            <img src="assets/images/pilar-capacitacao.jpg" alt="Treinamento prático e capacitação corporativa em Inteligência Artificial">
+            <span class="pillar-media-tag">Formação Executiva &amp; In-Company</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ÁREA 04 — PESQUISA E RELAÇÕES HUMANAS
+         ==================================================================== -->
+    <section id="pesquisa" class="pillar-detail-section section-cream">
+      <div class="container pillar-split reverse">
+        <div class="pillar-content">
+          <span class="pillar-badge">Área de Atuação 04 • P&amp;D Experimental</span>
+          <h2>Pesquisa e Relações Humanas</h2>
+          <p class="pillar-subtitle">
+            Pesquisa e desenvolvimento experimental com foco no fator humano.
+          </p>
+
+          <ul class="pillar-features">
+            <li>
+              <span class="feature-bullet-icon">01</span>
+              <div>
+                <strong>Desenvolvimento Experimental</strong>
+                <span>Prototipagem de soluções sociais aplicadas.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">02</span>
+              <div>
+                <strong>Dinâmicas Organizacionais</strong>
+                <span>Métricas sobre interação entre pessoas e tecnologia.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">03</span>
+              <div>
+                <strong>IA Humanizada</strong>
+                <span>Ferramentas que amplificam potenciais sem alienação.</span>
+              </div>
+            </li>
+          </ul>
+
+          <a href="index.html#contato" class="btn btn-teal">Conversar sobre Projetos de P&amp;D</a>
+        </div>
+
+        <div class="pillar-media">
+          <div class="pillar-media-frame">
+            <img src="assets/images/pilar-pesquisa.jpg" alt="Pesquisa e desenvolvimento experimental com foco no fator humano e IA humanizada">
+            <span class="pillar-media-tag">IA Humanizada &amp; Fator Humano</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ÁREA 05 — EVENTOS E DISSEMINAÇÃO TÉCNICA
+         ==================================================================== -->
+    <section id="eventos" class="pillar-detail-section section-white">
+      <div class="container pillar-split">
+        <div class="pillar-content">
+          <span class="pillar-badge teal">Área de Atuação 05 • Comunidade &amp; Conhecimento</span>
+          <h2>Eventos e Disseminação Técnica</h2>
+          <p class="pillar-subtitle">
+            Fortalecimento da comunidade e conexão com o ecossistema tecnológico.
+          </p>
+
+          <ul class="pillar-features">
+            <li>
+              <span class="feature-bullet-icon">01</span>
+              <div>
+                <strong>Workshops Especializados</strong>
+                <span>Atividades práticas com foco em resolução técnica.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">02</span>
+              <div>
+                <strong>Seminários Corporativos</strong>
+                <span>Debates sobre tendências, mercado e ética em IA.</span>
+              </div>
+            </li>
+            <li>
+              <span class="feature-bullet-icon">03</span>
+              <div>
+                <strong>Palestras Customizadas</strong>
+                <span>Conteúdo direcionado para convenções e líderes.</span>
+              </div>
+            </li>
+          </ul>
+
+          <a href="index.html#contato" class="btn btn-primary">Solicitar Palestra ou Workshop</a>
+        </div>
+
+        <div class="pillar-media">
+          <div class="pillar-media-frame">
+            <img src="assets/images/pilar-eventos.jpg" alt="Seminários corporativos, workshops especializados e palestras técnicas sobre IA">
+            <span class="pillar-media-tag">Seminários, Workshops &amp; Keynotes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="final-cta">
+      <div class="container">
+        <span class="eyebrow">Conectando Pessoas, Dados e Negócios</span>
+        <h2 class="section-title">Pronto para aplicar <em>Inteligência Artificial</em> na sua organização?</h2>
+        <p>Converse diretamente com um de nossos especialistas e descubra a solução ideal para o momento da sua empresa.</p>
+        <div style="display:flex; justify-content:center; gap:0.9rem; flex-wrap:wrap;">
+          <a href="index.html#contato" class="btn btn-primary btn-lg">Solicitar Proposta</a>
+          <a href="https://wa.me/5541988764721?text=Ol%C3%A1%21%20Gostaria%20de%20conversar%20sobre%20as%20solu%C3%A7%C3%B5es%20da%20ConectaMais." target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-lg">WhatsApp (41) 98876-4721</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé institucional -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-logo" aria-label="ConectaMais — voltar ao início">
+            <img src="assets/images/logo-oficial-conectamais.png" alt="ConectaMais — Inteligência Aplicada">
+          </a>
+          <p style="margin:0; font-size:0.9rem; max-width:36ch;">
+            Conectando Pessoas, Dados e Negócios. Inteligência Artificial Aplicada, Soluções Corporativas, Pesquisa &amp; Inovação e Governança em IA.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Áreas de Atuação</h4>
+          <ul class="footer-links">
+            <li><a href="#desenvolvimento">Desenvolvimento &amp; IA</a></li>
+            <li><a href="#consultoria">Consultoria &amp; Governança</a></li>
+            <li><a href="#capacitacao">Capacitação Corporativa</a></li>
+            <li><a href="#pesquisa">Pesquisa &amp; Relações Humanas</a></li>
+            <li><a href="#eventos">Eventos &amp; Workshops</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Cursos &amp; Iniciativas</h4>
+          <ul class="footer-links">
+            <li><a href="cursos/ia-maturidade.html">Curso de IA para 30+, 40+, 50+ e 60+</a></li>
+            <li><a href="cursos/rede-de-mentores.html">Rede de Mentores Masters</a></li>
+            <li><a href="index.html#ecossistema">Ecossistema de IA Aplicada</a></li>
+            <li><a href="privacidade.html">Política de Privacidade</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato &amp; Endereço</h4>
+          <ul class="footer-links">
+            <li>Curitiba, Paraná — Brasil</li>
+            <li><a href="tel:+5541988764721">(41) 98876-4721</a></li>
+            <li><a href="mailto:info@conectamais.digital">info@conectamais.digital</a></li>
+            <li><a href="https://www.conectamais.digital" target="_blank" rel="noopener noreferrer">www.conectamais.digital</a></li>
+            <li><a href="https://www.linkedin.com/company/conectamais-intelig%C3%AAncia-aplicada/home/?viewAsMember=true" target="_blank" rel="noopener noreferrer">LinkedIn — Conectamais</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ConectaMais — Inteligência Aplicada. Todos os direitos reservados.</span>
+        <a href="privacidade.html">Política de Privacidade</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/5541988764721?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20ConectaMais%20e%20gostaria%20de%20conversar%20sobre%20as%20solu%C3%A7%C3%B5es%20de%20IA."
+     target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Falar com a ConectaMais pelo WhatsApp">
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
